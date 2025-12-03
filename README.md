@@ -1,5 +1,3 @@
----
-
 # 🚀 ReactJS App Deployment using Terraform and AWS Console
 
 ### **Using Terraform + AWS Console**
@@ -21,7 +19,6 @@ You can deploy the same infrastructure using:
 1. **Terraform (Automatic)**
 2. **AWS Console (Manual Step-by-Step)**
 
----
 
 # 📌 1. Terraform Deployment (Automatic)
 
